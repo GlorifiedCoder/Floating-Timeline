@@ -1,0 +1,39 @@
+# Node / frontend
+node_modules/
+dist/
+.vite/
+
+# Rust / Tauri
+/src-tauri/target/
+/target/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Local databases and backups
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.backup
+
+# Logs and temporary files
+*.log
+.tmp/
+.cache/
+
+# Packaged outputs
+/release/
+/installers/
+*.msi
+*.exe
+*.AppImage
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
